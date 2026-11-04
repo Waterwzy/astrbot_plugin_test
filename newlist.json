@@ -1,10 +1,11 @@
 {
-    "date_mon": 8,
-    "date_day": 19,
+    "date_mon": 11,
+    "date_day": 4,
     "master_id": 2916963017,
     "message_session": "mybot:GroupMessage:1012575925",
     "special_favorite_add": 1,
     "buff_num": 3,
+    "debt_transfer": 10,
     "buff_text_list": [
         {},
         {
@@ -54,35 +55,39 @@
         }
     ],
     "water_boss": {
-        "today_hp": 3200,
-        "hp_add_of_yesterday": -50,
-        "now_hp": 1053.6
+        "today_hp": 2470,
+        "hp_add_of_yesterday": 10,
+        "now_hp": 2.0
     },
     "user_data": {
         "2916963017": {
             "today_water": 3,
-            "total_water": 896,
-            "today_hp": 221.6,
-            "total_hp": 1141.5,
-            "favorite": 1731,
+            "total_water": 1094,
+            "today_hp": 135.0,
+            "total_hp": 2665.799999999999,
+            "favorite": 1485,
             "buff": [
                 2,
-                3
+                1
             ],
             "has_special_call": true,
             "special_call_type": "text",
             "special_call_random": 50,
             "special_call_content": "\u6c34\u6c34\u59d0\u59d0~",
-            "currency": 3146,
+            "currency": 1651,
             "count": 0,
-            "today_real_hp": 221.6
+            "today_real_hp": 135.0,
+            "active_day": 19,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "287524969": {
             "today_water": 0,
             "total_water": 30,
             "today_hp": 0,
-            "total_hp": 151.6,
-            "favorite": -7,
+            "total_hp": 160.29999999999998,
+            "favorite": -8,
             "buff": [
                 0,
                 0
@@ -93,25 +98,33 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 12,
+            "last_active": "2026-11-02",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3113287941": {
             "today_water": 3,
-            "total_water": 719,
-            "today_hp": 240.0,
-            "total_hp": 681.5,
-            "favorite": 1588,
+            "total_water": 914,
+            "today_hp": 69.6,
+            "total_hp": 1955.8000000000004,
+            "favorite": 951,
             "buff": [
-                2,
+                1,
                 1
             ],
             "has_special_call": true,
             "special_call_type": "text",
             "special_call_random": 30,
             "special_call_content": "\u597d\u611f\u52a0\u4e00",
-            "currency": 1279,
+            "currency": 4,
             "count": 0,
-            "today_real_hp": 240.0
+            "today_real_hp": 69.6,
+            "active_day": 15,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1797728368": {
             "today_water": 0,
@@ -129,7 +142,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2283255516": {
             "today_water": 0,
@@ -147,14 +164,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 13,
+            "last_active": "2026-11-02",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2454466986": {
             "today_water": 0,
-            "total_water": 157,
+            "total_water": 213,
             "today_hp": 0,
-            "total_hp": 234.70000000000005,
-            "favorite": 311,
+            "total_hp": 399.7000000000001,
+            "favorite": 322,
             "buff": [
                 0,
                 0
@@ -165,7 +186,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 13,
+            "last_active": "2026-11-03",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "434894423": {
             "today_water": 0,
@@ -183,14 +208,18 @@
             "special_call_content": "\u6211\u62ef\u6551\u4e86\u6574\u4e2a\u4e16\u754c \u5374\u5fd8\u4e86\u4f60",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2983368794": {
             "today_water": 0,
-            "total_water": 424,
+            "total_water": 475,
             "today_hp": 0,
-            "total_hp": 693.1,
-            "favorite": 860,
+            "total_hp": 240.5,
+            "favorite": 1862,
             "buff": [
                 0,
                 0
@@ -201,14 +230,18 @@
             "special_call_content": "\u8001\u5927\uff5e\u9a7e\u5230\uff01\uff01\uff01",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 4,
+            "last_active": "2026-10-26",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2221388664": {
             "today_water": 0,
-            "total_water": 48,
+            "total_water": 54,
             "today_hp": 0,
-            "total_hp": 154.60000000000002,
-            "favorite": 7,
+            "total_hp": 170.70000000000005,
+            "favorite": 11,
             "buff": [
                 0,
                 0
@@ -219,14 +252,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 13,
+            "last_active": "2026-11-03",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "502871236": {
             "today_water": 0,
             "total_water": 26,
             "today_hp": 0,
-            "total_hp": 469.9000000000001,
-            "favorite": 1090,
+            "total_hp": 119.9,
+            "favorite": 1756,
             "buff": [
                 0,
                 0
@@ -237,14 +274,18 @@
             "special_call_content": "\u5c0f\u5fc3\u6d63\u718a\uff08\u9003\uff09",
             "currency": 1,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 16,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1707880078": {
             "today_water": 0,
             "total_water": 27,
             "today_hp": 0,
-            "total_hp": 133.6,
-            "favorite": -4,
+            "total_hp": 4.9,
+            "favorite": 195,
             "buff": [
                 0,
                 0
@@ -255,7 +296,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 10,
+            "last_active": "2026-11-03",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3800880199": {
             "today_water": 0,
@@ -273,25 +318,33 @@
             "special_call_content": "\u81f3\u81fb\u59d0\u59d0~",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3762207553": {
             "today_water": 3,
-            "total_water": 484,
-            "today_hp": 232.0,
-            "total_hp": 1944.4,
-            "favorite": 1924,
+            "total_water": 703,
+            "today_hp": 357.5,
+            "total_hp": 3833.6,
+            "favorite": 1925,
             "buff": [
-                1,
+                3,
                 3
             ],
             "has_special_call": true,
             "special_call_type": "text",
             "special_call_random": 30,
             "special_call_content": "\u6253\u79cb\u98ce\u54af\uff01",
-            "currency": 130,
+            "currency": 796,
             "count": 0,
-            "today_real_hp": 232.0
+            "today_real_hp": 869.8,
+            "active_day": 17,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1597371743": {
             "today_water": 0,
@@ -309,14 +362,18 @@
             "special_call_content": "\u7b28\u86cb\u521d\u516d~",
             "currency": 21,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3263714186": {
             "today_water": 0,
             "total_water": 82,
-            "today_hp": 138.4,
-            "total_hp": 250.0,
-            "favorite": 859,
+            "today_hp": 0,
+            "total_hp": 263.1,
+            "favorite": 858,
             "buff": [
                 0,
                 0
@@ -326,15 +383,19 @@
             "special_call_random": 30,
             "special_call_content": "\u55b5\u55b5\u55b5",
             "currency": 0,
-            "count": 0,
-            "today_real_hp": 138.4
+            "count": 1,
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "206398757": {
             "today_water": 0,
-            "total_water": 157,
+            "total_water": 178,
             "today_hp": 0,
-            "total_hp": 157.5,
-            "favorite": 277,
+            "total_hp": 0.0,
+            "favorite": 609,
             "buff": [
                 0,
                 0
@@ -345,14 +406,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 12,
+            "last_active": "2026-11-01",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2745265597": {
             "today_water": 0,
-            "total_water": 144,
+            "total_water": 156,
             "today_hp": 0,
-            "total_hp": 8.1,
-            "favorite": 660,
+            "total_hp": 69.39999999999999,
+            "favorite": 639,
             "buff": [
                 0,
                 0
@@ -363,7 +428,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 6,
+            "last_active": "2026-11-01",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3686533306": {
             "today_water": 0,
@@ -381,14 +450,18 @@
             "special_call_content": "\u4eba\u673a~",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "706137232": {
             "today_water": 0,
-            "total_water": 31,
+            "total_water": 32,
             "today_hp": 0,
             "total_hp": 132.0,
-            "favorite": 100,
+            "favorite": 110,
             "buff": [
                 0,
                 0
@@ -399,7 +472,11 @@
             "special_call_content": "\u732b\u732b\u7cd5\u59d0\u59d0~",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 4,
+            "last_active": "2026-11-01",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1342985631": {
             "today_water": 0,
@@ -417,7 +494,11 @@
             "special_call_content": "\u5982\u679c\u4f60\u5f88\u5e78\u8fd0\uff0c\u613f\u706f\u706b\u6307\u5f15\u4f60",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "292344703": {
             "today_water": 0,
@@ -435,14 +516,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 1,
+            "last_active": "2026-10-22",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3385346898": {
             "today_water": 0,
-            "total_water": 458,
+            "total_water": 468,
             "today_hp": 0,
-            "total_hp": 713.4000000000001,
-            "favorite": 763,
+            "total_hp": 731.7000000000002,
+            "favorite": 776,
             "buff": [
                 0,
                 0
@@ -453,7 +538,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 3,
+            "last_active": "2026-11-02",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3603922871": {
             "today_water": 0,
@@ -471,14 +560,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1591803092": {
             "today_water": 0,
             "total_water": 2,
             "today_hp": 0,
-            "total_hp": 297.8,
-            "favorite": -223,
+            "total_hp": 309.3,
+            "favorite": -233,
             "buff": [
                 0,
                 0
@@ -489,7 +582,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1797322599": {
             "today_water": 0,
@@ -507,14 +604,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2447192783": {
             "today_water": 0,
             "total_water": 39,
             "today_hp": 0,
-            "total_hp": 115.6,
-            "favorite": 26,
+            "total_hp": 134.0,
+            "favorite": 9,
             "buff": [
                 0,
                 0
@@ -525,7 +626,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 7,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3842824261": {
             "today_water": 0,
@@ -543,7 +648,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3224678516": {
             "today_water": 0,
@@ -561,7 +670,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "431966798": {
             "today_water": 0,
@@ -579,29 +692,37 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 1,
+            "last_active": "2026-10-21",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3224095013": {
             "today_water": 3,
-            "total_water": 674,
-            "today_hp": 467.3,
-            "total_hp": 1029.3,
-            "favorite": 1862,
+            "total_water": 800,
+            "today_hp": 114.0,
+            "total_hp": 1080.3000000000002,
+            "favorite": 1957,
             "buff": [
-                3,
-                2
+                2,
+                3
             ],
             "has_special_call": true,
             "special_call_type": "image",
             "special_call_random": 30,
             "special_call_content": "data/plugins/astrbot_plugin_test/images/call/3224095013.gif",
-            "currency": 2924,
+            "currency": 5263,
             "count": 0,
-            "today_real_hp": 467.3
+            "today_real_hp": 114.0,
+            "active_day": 18,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1467893085": {
             "today_water": 0,
-            "total_water": 828,
+            "total_water": 855,
             "today_hp": 0,
             "total_hp": 742.1,
             "favorite": 2000,
@@ -613,27 +734,35 @@
             "special_call_type": "image",
             "special_call_random": 50,
             "special_call_content": "data/plugins/astrbot_plugin_test/images/call/1467893085.jpg",
-            "currency": 1531,
+            "currency": 1561,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 17,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2175364832": {
             "today_water": 3,
-            "total_water": 506,
-            "today_hp": 476.0,
-            "total_hp": 255.70000000000002,
-            "favorite": 1790,
+            "total_water": 674,
+            "today_hp": 581.5,
+            "total_hp": 410.7,
+            "favorite": 1638,
             "buff": [
                 3,
-                1
+                3
             ],
             "has_special_call": false,
             "special_call_type": "",
             "special_call_random": 0,
             "special_call_content": "",
-            "currency": 3650,
+            "currency": 12291,
             "count": 0,
-            "today_real_hp": 476.0
+            "today_real_hp": 581.5,
+            "active_day": 17,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1275191036": {
             "today_water": 0,
@@ -651,14 +780,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 3,
+            "last_active": "2026-10-25",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2000945": {
             "today_water": 0,
             "total_water": 119,
             "today_hp": 0,
-            "total_hp": 122.6,
-            "favorite": 221,
+            "total_hp": 159.19999999999996,
+            "favorite": 186,
             "buff": [
                 0,
                 0
@@ -669,7 +802,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2096321460": {
             "today_water": 0,
@@ -687,14 +824,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2165329855": {
-            "today_water": 3,
-            "total_water": 316,
-            "today_hp": 139.2,
-            "total_hp": 414.30000000000007,
-            "favorite": 822,
+            "today_water": 0,
+            "total_water": 349,
+            "today_hp": 0,
+            "total_hp": 491.2,
+            "favorite": 858,
             "buff": [
                 0,
                 0
@@ -704,15 +845,19 @@
             "special_call_random": 30,
             "special_call_content": "data/plugins/astrbot_plugin_test/images/call/2165329855.jpg",
             "currency": 0,
-            "count": 0,
-            "today_real_hp": 139.2
+            "count": 1,
+            "today_real_hp": 0,
+            "active_day": 2,
+            "last_active": "2026-10-31",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1503293697": {
             "today_water": 0,
             "total_water": 9,
-            "today_hp": 0,
-            "total_hp": 20.0,
-            "favorite": -8,
+            "today_hp": 22.5,
+            "total_hp": 37.10000000000001,
+            "favorite": -24,
             "buff": [
                 0,
                 0
@@ -722,8 +867,12 @@
             "special_call_random": 0,
             "special_call_content": "",
             "currency": 0,
-            "count": 1,
-            "today_real_hp": 0
+            "count": 0,
+            "today_real_hp": 22.5,
+            "active_day": 7,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3798019474": {
             "today_water": 0,
@@ -741,14 +890,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2052361": {
             "today_water": 0,
-            "total_water": 24,
+            "total_water": 26,
             "today_hp": 0,
-            "total_hp": 69.60000000000001,
-            "favorite": 18,
+            "total_hp": 94.30000000000001,
+            "favorite": 8,
             "buff": [
                 0,
                 0
@@ -759,14 +912,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 4,
+            "last_active": "2026-10-26",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3693439025": {
             "today_water": 3,
-            "total_water": 560,
+            "total_water": 719,
             "today_hp": 0,
-            "total_hp": 607.4000000000001,
-            "favorite": 1466,
+            "total_hp": 638.3000000000001,
+            "favorite": 1946,
             "buff": [
                 1,
                 1
@@ -777,7 +934,11 @@
             "special_call_content": "\u9003\u79bb\u732b\u5a18\u55b5\uff5e",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 13,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1844833323": {
             "today_water": 0,
@@ -795,7 +956,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 6,
+            "last_active": "2026-11-03",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "631974973": {
             "today_water": 0,
@@ -813,32 +978,40 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 2,
+            "last_active": "2026-10-31",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2411972143": {
-            "today_water": 0,
-            "total_water": 325,
-            "today_hp": 0,
-            "total_hp": 506.4,
-            "favorite": 732.0,
+            "today_water": 3,
+            "total_water": 535,
+            "today_hp": 201.6,
+            "total_hp": 846.6,
+            "favorite": 1571.0,
             "buff": [
-                0,
-                0
+                1,
+                1
             ],
             "has_special_call": false,
             "special_call_type": "",
             "special_call_random": 0,
             "special_call_content": "",
             "currency": 0,
-            "count": 1,
-            "today_real_hp": 0
+            "count": 0,
+            "today_real_hp": 201.6,
+            "active_day": 17,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3102861598": {
             "today_water": 0,
             "total_water": 2,
             "today_hp": 0,
-            "total_hp": 240.59999999999997,
-            "favorite": -153,
+            "total_hp": 335.7,
+            "favorite": -242,
             "buff": [
                 0,
                 0
@@ -849,7 +1022,11 @@
             "special_call_content": "hxy\u5927\u4eba\u4e3e\u4e16\u65e0\u53cc\uff01hxy\u5927\u4eba\u806a\u660e\u7edd\u9876\uff01hxy\u5927\u4eba\u6c89\u9c7c\u843d\u96c1\uff01",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 3,
+            "last_active": "2026-11-01",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2745087084": {
             "today_water": 0,
@@ -867,7 +1044,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1658722951": {
             "today_water": 0,
@@ -885,14 +1066,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 1,
+            "last_active": "2026-11-03",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2572402768": {
             "today_water": 0,
-            "total_water": 108,
+            "total_water": 183,
             "today_hp": 0,
-            "total_hp": 210.90000000000003,
-            "favorite": 213,
+            "total_hp": 369.70000000000005,
+            "favorite": 299,
             "buff": [
                 0,
                 0
@@ -903,7 +1088,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 5,
+            "last_active": "2026-11-03",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2424928574": {
             "today_water": 0,
@@ -921,7 +1110,11 @@
             "special_call_content": "data/plugins/astrbot_plugin_test/images/call/2424928574.jpg",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 7,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3446278624": {
             "today_water": 0,
@@ -939,14 +1132,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3680269120": {
             "today_water": 0,
             "total_water": 10,
             "today_hp": 0,
-            "total_hp": 973.8999999999994,
-            "favorite": -946,
+            "total_hp": 969.2999999999998,
+            "favorite": -897,
             "buff": [
                 0,
                 0
@@ -955,9 +1152,13 @@
             "special_call_type": "",
             "special_call_random": 0,
             "special_call_content": "",
-            "currency": 0,
+            "currency": 236,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 11,
+            "last_active": "2026-11-02",
+            "debt": 0,
+            "max_debt_value": 70
         },
         "331848715": {
             "today_water": 0,
@@ -975,7 +1176,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3136485058": {
             "today_water": 0,
@@ -993,7 +1198,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2530059525": {
             "today_water": 0,
@@ -1011,13 +1220,83 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3877340112": {
             "today_water": 0,
-            "total_water": 29,
+            "total_water": 32,
             "today_hp": 0,
             "total_hp": 42.9,
+            "favorite": 65,
+            "buff": [
+                0,
+                0
+            ],
+            "has_special_call": false,
+            "special_call_type": "",
+            "special_call_random": 0,
+            "special_call_content": "",
+            "currency": 0,
+            "count": 1,
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
+        },
+        "3368601311": {
+            "today_water": 0,
+            "total_water": 493,
+            "today_hp": 0,
+            "total_hp": 286.20000000000005,
+            "favorite": 1769,
+            "buff": [
+                0,
+                0
+            ],
+            "has_special_call": true,
+            "special_call_type": "text",
+            "special_call_random": 33550336,
+            "special_call_content": "33550336",
+            "currency": 225,
+            "count": 1,
+            "today_real_hp": 0,
+            "active_day": 1,
+            "last_active": "2026-10-25",
+            "debt": 0,
+            "max_debt_value": 0
+        },
+        "3985977401": {
+            "today_water": 0,
+            "total_water": 36,
+            "today_hp": 0,
+            "total_hp": 157.89999999999998,
+            "favorite": -9,
+            "buff": [
+                0,
+                0
+            ],
+            "has_special_call": false,
+            "special_call_type": "",
+            "special_call_random": 0,
+            "special_call_content": "",
+            "currency": 0,
+            "count": 1,
+            "today_real_hp": 0,
+            "active_day": 13,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
+        },
+        "3584246539": {
+            "today_water": 0,
+            "total_water": 62,
+            "today_hp": 0,
+            "total_hp": 154.7,
             "favorite": 56,
             "buff": [
                 0,
@@ -1029,61 +1308,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
-        },
-        "3368601311": {
-            "today_water": 0,
-            "total_water": 490,
-            "today_hp": 0,
-            "total_hp": 403.70000000000005,
-            "favorite": 1477,
-            "buff": [
-                0,
-                0
-            ],
-            "has_special_call": true,
-            "special_call_type": "text",
-            "special_call_random": 33550336,
-            "special_call_content": "33550336",
-            "currency": 265,
-            "count": 1,
-            "today_real_hp": 0
-        },
-        "3985977401": {
-            "today_water": 0,
-            "total_water": 33,
-            "today_hp": 0,
-            "total_hp": 136.5,
-            "favorite": -6,
-            "buff": [
-                0,
-                0
-            ],
-            "has_special_call": false,
-            "special_call_type": "",
-            "special_call_random": 0,
-            "special_call_content": "",
-            "currency": 0,
-            "count": 1,
-            "today_real_hp": 0
-        },
-        "3584246539": {
-            "today_water": 0,
-            "total_water": 62,
-            "today_hp": 0,
-            "total_hp": 147.0,
-            "favorite": 63,
-            "buff": [
-                0,
-                0
-            ],
-            "has_special_call": false,
-            "special_call_type": "",
-            "special_call_random": 0,
-            "special_call_content": "",
-            "currency": 0,
-            "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 1,
+            "last_active": "2026-10-29",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3763169591": {
             "today_water": 0,
@@ -1101,14 +1330,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3892917568": {
             "today_water": 0,
-            "total_water": 21,
+            "total_water": 24,
             "today_hp": 0,
-            "total_hp": 67.30000000000001,
-            "favorite": -3,
+            "total_hp": 75.70000000000002,
+            "favorite": -2,
             "buff": [
                 0,
                 0
@@ -1119,14 +1352,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 4,
+            "last_active": "2026-11-01",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3812682893": {
             "today_water": 0,
-            "total_water": 252,
+            "total_water": 276,
             "today_hp": 0,
-            "total_hp": 56.900000000000006,
-            "favorite": 1412,
+            "total_hp": 97.2,
+            "favorite": 1248,
             "buff": [
                 0,
                 0
@@ -1135,27 +1372,35 @@
             "special_call_type": "",
             "special_call_random": 0,
             "special_call_content": "",
-            "currency": 0,
+            "currency": 155,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1023808307": {
-            "today_water": 0,
-            "total_water": 570,
-            "today_hp": 0,
-            "total_hp": 160.90000000000003,
-            "favorite": 1914,
+            "today_water": 3,
+            "total_water": 771,
+            "today_hp": 168.0,
+            "total_hp": 661.4,
+            "favorite": 1848,
             "buff": [
-                0,
-                0
+                1,
+                1
             ],
             "has_special_call": false,
             "special_call_type": "",
             "special_call_random": 0,
             "special_call_content": "",
-            "currency": 270,
-            "count": 1,
-            "today_real_hp": 0
+            "currency": 4,
+            "count": 0,
+            "today_real_hp": 168.0,
+            "active_day": 16,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2743972806": {
             "today_water": 0,
@@ -1173,7 +1418,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2701699091": {
             "today_water": 0,
@@ -1191,7 +1440,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3820534944": {
             "today_water": 0,
@@ -1209,32 +1462,40 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 5,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3877792948": {
-            "today_water": 3,
-            "total_water": 42,
-            "today_hp": 39.0,
-            "total_hp": 98.60000000000001,
-            "favorite": 307,
+            "today_water": 0,
+            "total_water": 126,
+            "today_hp": 0,
+            "total_hp": 198.7,
+            "favorite": 625,
             "buff": [
-                1,
-                1
+                0,
+                0
             ],
             "has_special_call": true,
             "special_call_type": "image",
             "special_call_random": 30,
             "special_call_content": "data/plugins/astrbot_plugin_test/images/call/3877792948.jpg",
             "currency": 2,
-            "count": 0,
-            "today_real_hp": 39.0
+            "count": 1,
+            "today_real_hp": 0,
+            "active_day": 14,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2642797027": {
             "today_water": 3,
-            "total_water": 179,
-            "today_hp": 133.2,
-            "total_hp": 173.50000000000003,
-            "favorite": 714,
+            "total_water": 341,
+            "today_hp": 144.9,
+            "total_hp": 813.3999999999996,
+            "favorite": 602,
             "buff": [
                 1,
                 1
@@ -1245,14 +1506,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 0,
-            "today_real_hp": 133.2
+            "today_real_hp": 144.9,
+            "active_day": 14,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1932325692": {
             "today_water": 0,
-            "total_water": 322,
+            "total_water": 349,
             "today_hp": 0,
-            "total_hp": 748.5999999999998,
-            "favorite": 542,
+            "total_hp": 633.4,
+            "favorite": 876,
             "buff": [
                 0,
                 0
@@ -1263,14 +1528,18 @@
             "special_call_content": "data/plugins/astrbot_plugin_test/images/call/1932325692.gif",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 12,
+            "last_active": "2026-11-03",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3337411391": {
             "today_water": 0,
-            "total_water": 98,
+            "total_water": 125,
             "today_hp": 0,
-            "total_hp": 159.29999999999998,
-            "favorite": 212,
+            "total_hp": 232.70000000000002,
+            "favorite": 231,
             "buff": [
                 0,
                 0
@@ -1281,7 +1550,11 @@
             "special_call_content": "\u732b\u5a18",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 1,
+            "last_active": "2026-10-21",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3905345904": {
             "today_water": 0,
@@ -1299,14 +1572,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3408662870": {
             "today_water": 0,
             "total_water": 3,
             "today_hp": 0,
             "total_hp": 26.8,
-            "favorite": 182,
+            "favorite": 187,
             "buff": [
                 0,
                 0
@@ -1317,7 +1594,11 @@
             "special_call_content": "leaf\u59d0\u59d0~",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 4,
+            "last_active": "2026-11-01",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2014618466": {
             "today_water": 0,
@@ -1335,13 +1616,17 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3499880997": {
             "today_water": 0,
             "total_water": 3,
             "today_hp": 0,
-            "total_hp": 24.8,
+            "total_hp": 28.1,
             "favorite": -10,
             "buff": [
                 0,
@@ -1353,14 +1638,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 9,
+            "last_active": "2026-11-02",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "272293517": {
             "today_water": 0,
             "total_water": 27,
             "today_hp": 0,
-            "total_hp": 89.19999999999999,
-            "favorite": 19,
+            "total_hp": 102.49999999999997,
+            "favorite": 7,
             "buff": [
                 0,
                 0
@@ -1371,14 +1660,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 3,
+            "last_active": "2026-10-28",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3100569599": {
             "today_water": 0,
             "total_water": 0,
             "today_hp": 0,
-            "total_hp": 60.099999999999994,
-            "favorite": -28,
+            "total_hp": 0.1,
+            "favorite": 62,
             "buff": [
                 0,
                 0
@@ -1389,7 +1682,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3322388416": {
             "today_water": 0,
@@ -1407,7 +1704,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3825715592": {
             "today_water": 0,
@@ -1425,7 +1726,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3075929352": {
             "today_water": 0,
@@ -1443,7 +1748,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 12,
+            "last_active": "2026-11-03",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3069301864": {
             "today_water": 0,
@@ -1461,14 +1770,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 5,
+            "last_active": "2026-11-01",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3882803217": {
             "today_water": 0,
             "total_water": 0,
             "today_hp": 0,
-            "total_hp": 31.9,
-            "favorite": -29,
+            "total_hp": 51.8,
+            "favorite": -48,
             "buff": [
                 0,
                 0
@@ -1479,14 +1792,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "182359734": {
             "today_water": 0,
             "total_water": 3,
             "today_hp": 0,
-            "total_hp": 60.099999999999994,
-            "favorite": -38,
+            "total_hp": 65.5,
+            "favorite": -43,
             "buff": [
                 0,
                 0
@@ -1497,7 +1814,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3927375829": {
             "today_water": 0,
@@ -1515,7 +1836,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3427703294": {
             "today_water": 0,
@@ -1533,14 +1858,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3434447249": {
-            "today_water": 0,
-            "total_water": 388,
+            "today_water": 3,
+            "total_water": 517,
             "today_hp": 0,
-            "total_hp": 113.5,
-            "favorite": 1633,
+            "total_hp": 163.59999999999997,
+            "favorite": 1957,
             "buff": [
                 0,
                 0
@@ -1549,34 +1878,42 @@
             "special_call_type": "",
             "special_call_random": 0,
             "special_call_content": "",
-            "currency": 0,
+            "currency": 12,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 16,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2108796601": {
-            "today_water": 0,
-            "total_water": 432,
-            "today_hp": 0,
-            "total_hp": 469.99999999999994,
-            "favorite": 754,
+            "today_water": 3,
+            "total_water": 657,
+            "today_hp": 399.6,
+            "total_hp": 1142.2,
+            "favorite": 1925,
             "buff": [
-                0,
-                0
+                3,
+                2
             ],
             "has_special_call": false,
             "special_call_type": "",
             "special_call_random": 0,
             "special_call_content": "",
-            "currency": 2702,
+            "currency": 2571,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 399.6,
+            "active_day": 16,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3670930081": {
             "today_water": 0,
-            "total_water": 147,
+            "total_water": 171,
             "today_hp": 0,
-            "total_hp": 207.80000000000004,
-            "favorite": 257,
+            "total_hp": 240.50000000000006,
+            "favorite": 300,
             "buff": [
                 0,
                 0
@@ -1587,14 +1924,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 15,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3043194396": {
             "today_water": 0,
             "total_water": 239,
             "today_hp": 0,
-            "total_hp": 120.9,
-            "favorite": 667,
+            "total_hp": 137.5,
+            "favorite": 651,
             "buff": [
                 0,
                 0
@@ -1605,7 +1946,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 17,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1759019380": {
             "today_water": 0,
@@ -1623,7 +1968,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 1,
+            "last_active": "2026-11-01",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1271238801": {
             "today_water": 0,
@@ -1641,7 +1990,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3662314258": {
             "today_water": 0,
@@ -1659,14 +2012,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "634214545": {
             "today_water": 0,
-            "total_water": 279,
+            "total_water": 372,
             "today_hp": 0,
-            "total_hp": 505.1,
-            "favorite": 394,
+            "total_hp": 711.5999999999998,
+            "favorite": 487,
             "buff": [
                 0,
                 0
@@ -1677,7 +2034,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 1,
+            "last_active": "2026-10-20",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1373547386": {
             "today_water": 0,
@@ -1695,7 +2056,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "761865476": {
             "today_water": 0,
@@ -1713,14 +2078,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "919825445": {
             "today_water": 0,
-            "total_water": 33,
+            "total_water": 36,
             "today_hp": 0,
-            "total_hp": 68.10000000000001,
-            "favorite": 38,
+            "total_hp": 76.80000000000001,
+            "favorite": 42,
             "buff": [
                 0,
                 0
@@ -1731,25 +2100,33 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1786610356": {
-            "today_water": 0,
-            "total_water": 0,
-            "today_hp": 0,
-            "total_hp": 2.8,
-            "favorite": -2,
+            "today_water": 3,
+            "total_water": 84,
+            "today_hp": 34.8,
+            "total_hp": 214.6,
+            "favorite": 0,
             "buff": [
-                0,
-                0
+                1,
+                1
             ],
             "has_special_call": false,
             "special_call_type": "",
             "special_call_random": 0,
             "special_call_content": "",
-            "currency": 0,
-            "count": 1,
-            "today_real_hp": 0
+            "currency": 2,
+            "count": 0,
+            "today_real_hp": 34.8,
+            "active_day": 19,
+            "last_active": "2026-11-04",
+            "debt": 45,
+            "max_debt_value": 70
         },
         "3073830863": {
             "today_water": 0,
@@ -1767,7 +2144,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2579989548": {
             "today_water": 0,
@@ -1785,7 +2166,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2564484407": {
             "today_water": 0,
@@ -1803,14 +2188,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2207962704": {
             "today_water": 0,
             "total_water": 153,
             "today_hp": 0,
-            "total_hp": 132.6,
-            "favorite": 257,
+            "total_hp": 6.8,
+            "favorite": 457,
             "buff": [
                 0,
                 0
@@ -1819,9 +2208,13 @@
             "special_call_type": "",
             "special_call_random": 0,
             "special_call_content": "",
-            "currency": 95,
+            "currency": 45,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2326560537": {
             "today_water": 0,
@@ -1839,14 +2232,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 3,
+            "last_active": "2026-10-21",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3496395341": {
             "today_water": 0,
-            "total_water": 56,
+            "total_water": 80,
             "today_hp": 0,
-            "total_hp": 270.8,
-            "favorite": -49,
+            "total_hp": 341.0,
+            "favorite": -36,
             "buff": [
                 0,
                 0
@@ -1857,14 +2254,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 4,
+            "last_active": "2026-11-03",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3911092764": {
             "today_water": 0,
-            "total_water": 135,
+            "total_water": 138,
             "today_hp": 0,
-            "total_hp": 221.2,
-            "favorite": 211,
+            "total_hp": 226.2,
+            "favorite": 215,
             "buff": [
                 0,
                 0
@@ -1875,7 +2276,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 2,
+            "last_active": "2026-10-31",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1853617192": {
             "today_water": 0,
@@ -1893,7 +2298,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1994067649": {
             "today_water": 0,
@@ -1911,7 +2320,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1158026885": {
             "today_water": 0,
@@ -1929,7 +2342,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3823758298": {
             "today_water": 0,
@@ -1947,7 +2364,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3665322730": {
             "today_water": 0,
@@ -1965,7 +2386,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3516791958": {
             "today_water": 0,
@@ -1983,7 +2408,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 2,
+            "last_active": "2026-10-26",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3477001576": {
             "today_water": 0,
@@ -2001,7 +2430,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3790924665": {
             "today_water": 0,
@@ -2019,7 +2452,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3051979160": {
             "today_water": 0,
@@ -2037,7 +2474,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 2,
+            "last_active": "2026-10-31",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "0": {
             "today_water": 0,
@@ -2055,7 +2496,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3890157608": {
             "today_water": 0,
@@ -2073,7 +2518,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 3,
+            "last_active": "2026-11-01",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3795380539": {
             "today_water": 0,
@@ -2091,7 +2540,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1720272630": {
             "today_water": 0,
@@ -2109,13 +2562,17 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1951636211": {
             "today_water": 0,
-            "total_water": 0,
+            "total_water": 6,
             "today_hp": 0,
-            "total_hp": 0,
+            "total_hp": 12.399999999999999,
             "favorite": 0,
             "buff": [
                 0,
@@ -2125,9 +2582,13 @@
             "special_call_type": "",
             "special_call_random": 0,
             "special_call_content": "",
-            "currency": 0,
+            "currency": 17,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 3,
+            "last_active": "2026-10-30",
+            "debt": 22,
+            "max_debt_value": 20
         },
         "1285089398": {
             "today_water": 0,
@@ -2145,7 +2606,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 1,
+            "last_active": "2026-10-31",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2153134331": {
             "today_water": 0,
@@ -2163,7 +2628,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 1,
+            "last_active": "2026-11-02",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "735231951": {
             "today_water": 0,
@@ -2181,7 +2650,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2042651733": {
             "today_water": 0,
@@ -2199,7 +2672,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2782911904": {
             "today_water": 0,
@@ -2217,7 +2694,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1442463331": {
             "today_water": 0,
@@ -2235,7 +2716,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "4010734426": {
             "today_water": 0,
@@ -2253,7 +2738,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2490328407": {
             "today_water": 0,
@@ -2271,7 +2760,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3504483950": {
             "today_water": 0,
@@ -2289,7 +2782,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 6,
+            "last_active": "2026-11-01",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "412250852": {
             "today_water": 0,
@@ -2307,7 +2804,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3921345725": {
             "today_water": 0,
@@ -2325,14 +2826,18 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3070659833": {
             "today_water": 0,
-            "total_water": 0,
-            "today_hp": 60.8,
-            "total_hp": 184.59999999999997,
-            "favorite": -169,
+            "total_water": 108,
+            "today_hp": 0,
+            "total_hp": 471.89999999999986,
+            "favorite": -108,
             "buff": [
                 0,
                 0
@@ -2342,8 +2847,12 @@
             "special_call_random": 0,
             "special_call_content": "",
             "currency": 0,
-            "count": 0,
-            "today_real_hp": 60.8
+            "count": 1,
+            "today_real_hp": 0,
+            "active_day": 16,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3806134531": {
             "today_water": 0,
@@ -2361,7 +2870,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3760851301": {
             "today_water": 0,
@@ -2379,7 +2892,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 2,
+            "last_active": "2026-10-24",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2275004207": {
             "today_water": 0,
@@ -2397,7 +2914,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3768556884": {
             "today_water": 0,
@@ -2415,7 +2936,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 1,
+            "last_active": "2026-10-21",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3818618440": {
             "today_water": 0,
@@ -2433,7 +2958,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 2,
+            "last_active": "2026-11-02",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2823357820": {
             "today_water": 0,
@@ -2451,7 +2980,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3883995715": {
             "today_water": 0,
@@ -2469,7 +3002,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3262270559": {
             "today_water": 0,
@@ -2487,7 +3024,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2339814880": {
             "today_water": 0,
@@ -2505,7 +3046,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "629209965": {
             "today_water": 0,
@@ -2523,7 +3068,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2434261353": {
             "today_water": 0,
@@ -2541,7 +3090,11 @@
             "special_call_content": "",
             "currency": 0,
             "count": 1,
-            "today_real_hp": 0
+            "today_real_hp": 0,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "1507929059": {
             "today_water": 0,
@@ -2559,7 +3112,11 @@
             "special_call_random": 0,
             "special_call_content": "",
             "currency": 0,
-            "count": 1
+            "count": 1,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3823991098": {
             "today_water": 0,
@@ -2577,7 +3134,11 @@
             "special_call_random": 0,
             "special_call_content": "",
             "currency": 0,
-            "count": 1
+            "count": 1,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3141327359": {
             "today_water": 0,
@@ -2595,7 +3156,11 @@
             "special_call_random": 0,
             "special_call_content": "",
             "currency": 0,
-            "count": 1
+            "count": 1,
+            "active_day": 2,
+            "last_active": "2026-11-01",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "2076975135": {
             "today_water": 0,
@@ -2613,7 +3178,11 @@
             "special_call_random": 0,
             "special_call_content": "",
             "currency": 0,
-            "count": 1
+            "count": 1,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
         },
         "3468708489": {
             "today_water": 0,
@@ -2631,7 +3200,275 @@
             "special_call_random": 0,
             "special_call_content": "",
             "currency": 0,
-            "count": 1
+            "count": 1,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
+        },
+        "2946297906": {
+            "today_water": 3,
+            "total_water": 72,
+            "today_hp": 38.5,
+            "today_real_hp": 38.5,
+            "total_hp": 189.69999999999996,
+            "favorite": 52,
+            "buff": [
+                0,
+                0
+            ],
+            "has_special_call": true,
+            "special_call_type": "text",
+            "special_call_random": 50,
+            "special_call_content": "\u8424\u5149\u706f\u59d0\u59d0~",
+            "currency": 0,
+            "count": 0,
+            "active_day": 17,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
+        },
+        "3922765943": {
+            "today_water": 0,
+            "total_water": 12,
+            "today_hp": 0,
+            "today_real_hp": 0,
+            "total_hp": 41.8,
+            "favorite": 0,
+            "buff": [
+                0,
+                0
+            ],
+            "has_special_call": false,
+            "special_call_type": "",
+            "special_call_random": 0,
+            "special_call_content": "",
+            "currency": 0,
+            "count": 1,
+            "active_day": 1,
+            "last_active": "2026-10-31",
+            "debt": 0,
+            "max_debt_value": 0
+        },
+        "3820450177": {
+            "today_water": 0,
+            "total_water": 0,
+            "today_hp": 0,
+            "today_real_hp": 0,
+            "total_hp": 21.8,
+            "favorite": -20,
+            "buff": [
+                0,
+                0
+            ],
+            "has_special_call": false,
+            "special_call_type": "",
+            "special_call_random": 0,
+            "special_call_content": "",
+            "currency": 0,
+            "count": 1,
+            "active_day": 4,
+            "last_active": "2026-10-27",
+            "debt": 0,
+            "max_debt_value": 0
+        },
+        "3794774937": {
+            "today_water": 0,
+            "total_water": 0,
+            "today_hp": 0,
+            "today_real_hp": 0,
+            "total_hp": 0,
+            "favorite": 0,
+            "buff": [
+                0,
+                0
+            ],
+            "has_special_call": false,
+            "special_call_type": "",
+            "special_call_random": 0,
+            "special_call_content": "",
+            "currency": 0,
+            "count": 1,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
+        },
+        "2457165698": {
+            "today_water": 0,
+            "total_water": 0,
+            "today_hp": 0,
+            "today_real_hp": 0,
+            "total_hp": 0,
+            "favorite": 0,
+            "buff": [
+                0,
+                0
+            ],
+            "has_special_call": false,
+            "special_call_type": "",
+            "special_call_random": 0,
+            "special_call_content": "",
+            "currency": 0,
+            "count": 1,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0
+        },
+        "2796091019": {
+            "today_water": 3,
+            "total_water": 129,
+            "today_hp": 89.0,
+            "today_real_hp": 89.0,
+            "total_hp": 86.4,
+            "favorite": 447,
+            "buff": [
+                0,
+                0
+            ],
+            "has_special_call": false,
+            "special_call_type": "",
+            "special_call_random": 0,
+            "special_call_content": "",
+            "currency": 2,
+            "count": 0,
+            "active_day": 17,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
+        },
+        "2954846267": {
+            "today_water": 0,
+            "total_water": 16,
+            "today_hp": 0,
+            "today_real_hp": 0,
+            "total_hp": 91.69999999999999,
+            "favorite": -36,
+            "buff": [
+                0,
+                0
+            ],
+            "has_special_call": false,
+            "special_call_type": "",
+            "special_call_random": 0,
+            "special_call_content": "",
+            "currency": 0,
+            "count": 1,
+            "active_day": 8,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
+        },
+        "1946431813": {
+            "today_water": 3,
+            "total_water": 174,
+            "today_hp": 115.5,
+            "today_real_hp": 115.5,
+            "total_hp": 61.699999999999996,
+            "favorite": 680,
+            "buff": [
+                1,
+                1
+            ],
+            "has_special_call": false,
+            "special_call_type": "",
+            "special_call_random": 0,
+            "special_call_content": "",
+            "currency": 0,
+            "count": 0,
+            "active_day": 17,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
+        },
+        "2938962752": {
+            "today_water": 0,
+            "total_water": 0,
+            "today_hp": 0,
+            "today_real_hp": 0,
+            "total_hp": 0,
+            "favorite": 0,
+            "buff": [
+                0,
+                0
+            ],
+            "has_special_call": false,
+            "special_call_type": "",
+            "special_call_random": 0,
+            "special_call_content": "",
+            "currency": 0,
+            "count": 1,
+            "active_day": 3,
+            "last_active": "2026-10-28",
+            "debt": 0,
+            "max_debt_value": 0
+        },
+        "2993518175": {
+            "today_water": 0,
+            "total_water": 0,
+            "today_hp": 0,
+            "today_real_hp": 0,
+            "total_hp": 0,
+            "favorite": 0,
+            "buff": [
+                0,
+                0
+            ],
+            "has_special_call": false,
+            "special_call_type": "",
+            "special_call_random": 0,
+            "special_call_content": "",
+            "currency": 0,
+            "count": 1,
+            "active_day": 16,
+            "last_active": "2026-11-04",
+            "debt": 0,
+            "max_debt_value": 0
+        },
+        "2078262971": {
+            "today_water": 0,
+            "total_water": 0,
+            "today_hp": 0,
+            "today_real_hp": 0,
+            "total_hp": 0,
+            "favorite": 0,
+            "buff": [
+                0,
+                0
+            ],
+            "has_special_call": false,
+            "special_call_type": "",
+            "special_call_random": 0,
+            "special_call_content": "",
+            "currency": 0,
+            "count": 1,
+            "active_day": 1,
+            "last_active": "2026-10-21",
+            "debt": 0,
+            "max_debt_value": 0
+        },
+        "2707798741": {
+            "today_water": 0,
+            "total_water": 0,
+            "today_hp": 0,
+            "today_real_hp": 0,
+            "total_hp": 0,
+            "favorite": 0,
+            "buff": [
+                0,
+                0
+            ],
+            "has_special_call": false,
+            "special_call_type": "",
+            "special_call_random": 0,
+            "special_call_content": "",
+            "currency": 0,
+            "count": 1,
+            "active_day": 1,
+            "last_active": "2026-10-24",
+            "debt": 0,
+            "max_debt_value": 0
         }
     }
 }

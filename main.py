@@ -5,6 +5,7 @@ import random
 import re
 import time
 import asyncio
+from datetime import date
 
 import astrbot.api.message_components as Comp
 from astrbot.api import logger
@@ -12,6 +13,10 @@ from astrbot.api.event import AstrMessageEvent, filter
 from astrbot.api.message_components import ComponentType
 from astrbot.api.star import Context, Star, register
 from astrbot.core.message.message_event_result import MessageChain
+
+
+class CannotDebtError(Exception):
+    pass
 
 
 @register("可爱の水水の可爱のbot", "Waterwzy", "一个简单的 Hello World 插件", "1.2.0")
@@ -36,7 +41,11 @@ class MyPlugin(Star):
             "special_call_random": 0,
             "special_call_content": "",
             "currency": 0,
-            "count": 1
+            "count": 1,
+            "active_day": 0,
+            "last_active": "",
+            "debt": 0,
+            "max_debt_value": 0,
         }
         if user not in waterlist['user_data']:
             waterlist['user_data'][user] = std_user
@@ -116,12 +125,23 @@ class MyPlugin(Star):
             elif level == 2:
                 more = 2.0
             elif level == 3:
-                more = 3.0
+                more = 3.5
 
         favorite_num *= more
         favorite_num = int(favorite_num)
 
         user_s = str(favorite_user)
+
+        if waterlist["user_data"][user_s]["debt"]:
+            debt = waterlist["user_data"][user_s]["debt"]
+            debt -= favorite_num
+            if debt > 0:
+                waterlist["user_data"][user_s]["debt"] = debt
+                return
+            else:
+                waterlist["user_data"][user_s]["debt"] = 0
+                favorite_num = -debt
+
         if waterlist["user_data"][user_s]["favorite"] + favorite_num > 2000:
             waterlist["user_data"][user_s]["currency"] += (
                 waterlist["user_data"][user_s]["favorite"] + favorite_num - 2000
@@ -132,6 +152,14 @@ class MyPlugin(Star):
 
         self.write_water(waterlist)
         return
+
+    def debt_currency(self, waterlist, user_s: int, debt_num: int):
+        if not waterlist["user_data"][user_s]["debt"]:
+            waterlist["user_data"][user_s]["max_debt_value"] = waterlist["user_data"][user_s]["active_day"] * waterlist["debt_transfer"]
+        if waterlist["user_data"][user_s]["max_debt_value"] < waterlist["user_data"][user_s]["debt"] + debt_num:
+            raise CannotDebtError
+        waterlist["user_data"][user_s]["debt"] += debt_num
+
 
     def is_at(self, msg_chain: list[Comp.BaseMessageComponent], bot_id: int) -> bool:
         for msg in msg_chain:
@@ -315,6 +343,9 @@ class MyPlugin(Star):
 
             waterlist["message_session"] = event.unified_msg_origin
 
+            if waterlist["user_data"][user_s]["last_active"] != date.today().isoformat():
+                waterlist["user_data"][user_s]["active_day"] += 1
+                waterlist["user_data"][user_s]["last_active"] = date.today().isoformat()
             # 修正条件判断
             if message_str == "打水" or message_str == "打淼" or message_str == "打沝":
                 if message_str == "打水":
@@ -476,7 +507,7 @@ class MyPlugin(Star):
                             )
                         )
                     elif -200 <= waterlist["user_data"][user_s]["favorite"] <= 0:
-                        chain.append(Comp.Plain("\u200b 杂鱼杂鱼~"))
+                        chain.append(Comp.Plain("\n快点跪下道歉啊，杂鱼。再不老实点，本小姐可就要认真嘲笑你了哦？呵呵……真可怜，连被骂都要本小姐亲自动手，你这辈子是不是注定只能当别人的笑料啊？"))
                         chain.append(
                             Comp.Image.fromFileSystem(
                                 "data/plugins/astrbot_plugin_test/images/low-low-favorite.jpg"
@@ -603,8 +634,19 @@ class MyPlugin(Star):
                     return
                 get_currency = int(message_str[4:])
                 if waterlist["user_data"][user_s]["favorite"] - get_currency < 0:
-                    rep_str = "你不能兑换这么多货币，不然好感度就要为负数了！"
+                    try:
+                        if waterlist["user_data"][user_s]["favorite"] >= 0:
+                            self.debt_currency(waterlist, user_s, get_currency - waterlist["user_data"][user_s]["favorite"])
+                            waterlist["user_data"][user_s]["favorite"] = 0
+                            waterlist["user_data"][user_s]["currency"] += get_currency
+                        else:
+                            self.debt_currency(waterlist, user_s, get_currency)
+                            waterlist["user_data"][user_s]["currency"] += get_currency
+                        rep_str = f"贷款成功，你目前的好感度为{waterlist["user_data"][user_s]["favorite"]}，目前货币数量为{waterlist["user_data"][user_s]["currency"]}"
+                    except CannotDebtError:
+                        rep_str = f"你不能兑换这么多货币，你目前的好感度为{waterlist["user_data"][user_s]["favorite"]}，可贷款上限为{waterlist["user_data"][user_s]["max_debt_value"]}，目前贷款数量为{waterlist["user_data"][user_s]["debt"]}"
                     yield event.plain_result(rep_str)
+                    self.write_water(waterlist)
                     return
                 waterlist["user_data"][user_s]["favorite"] -= get_currency
                 waterlist["user_data"][user_s]["currency"] += get_currency
