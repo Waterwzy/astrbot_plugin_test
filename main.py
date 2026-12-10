@@ -454,14 +454,14 @@ class MyPlugin(Star):
                     yield event.plain_result(
                         f"你现在的灌水可用值：{user_info['total_hp']}（输入“灌水 具体数值”以增加水水血量，打水伤害与灌水可用值换算比为10:1）"
                     )
-                elif (not self.is_float(message_str[3:])) or round(
-                    float(message_str[3:]), 1
-                ) <= 0 or not message_str.startswith("灌水 "):
+                elif (not self.is_float(message_str[2:])) or round(
+                    float(message_str[2:]), 1
+                ) <= 0 or not message_str.startswith("灌水"):
                     yield event.plain_result(
-                        "参数错误！（请输入正浮点数，灌水后需要有空格）"
+                        "参数错误！（请输入正浮点数）"
                     )
                 else:
-                    add_hp = round(float(message_str[3:]), 1)
+                    add_hp = round(float(message_str[2:]), 1)
                     if user_info["total_hp"] < add_hp or (
                         waterlist["water_boss"]["now_hp"] == 0
                         and user_info["total_hp"] - 1 < add_hp
