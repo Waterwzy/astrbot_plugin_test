@@ -15,6 +15,9 @@ from astrbot.api.star import Context, Star, register
 from astrbot.core.message.message_event_result import MessageChain
 
 
+UPDATE_HOUR = 4
+
+
 class CannotDebtError(Exception):
     pass
 
@@ -47,14 +50,14 @@ class MyPlugin(Star):
             "debt": 0,
             "max_debt_value": 0,
         }
-        if user not in waterlist['user_data']:
-            waterlist['user_data'][user] = std_user
+        if user not in waterlist["user_data"]:
+            waterlist["user_data"][user] = std_user
             return True
         flag = False
         for users in waterlist["user_data"]:
             for key, k_value in std_user.items():
-                if not key in waterlist['user_data'][users]:
-                    waterlist['user_data'][users][key] = k_value
+                if not key in waterlist["user_data"][users]:
+                    waterlist["user_data"][users][key] = k_value
                     flag = True
         return flag
 
@@ -74,8 +77,10 @@ class MyPlugin(Star):
                 buff_list.append({"buff": (i, level), "chance": 0})
                 if user_currency >= waterlist["buff_text_list"][i]["count"][level]:
                     if waterlist["buff_text_list"][i]["count"][level] != 0:
-                        buff_list[-1]["chance"] = waterlist["buff_text_list"][i]["count"][level]
-                    else :
+                        buff_list[-1]["chance"] = waterlist["buff_text_list"][i][
+                            "count"
+                        ][level]
+                    else:
                         buff_list[-1]["chance"] = 1
         chance_list = [item["chance"] for item in buff_list]
         buff_object = random.choices(buff_list, weights=chance_list, k=1)[0]["buff"]
@@ -155,11 +160,16 @@ class MyPlugin(Star):
 
     def debt_currency(self, waterlist, user_s: int, debt_num: int):
         if not waterlist["user_data"][user_s]["debt"]:
-            waterlist["user_data"][user_s]["max_debt_value"] = waterlist["user_data"][user_s]["active_day"] * waterlist["debt_transfer"]
-        if waterlist["user_data"][user_s]["max_debt_value"] < waterlist["user_data"][user_s]["debt"] + debt_num:
+            waterlist["user_data"][user_s]["max_debt_value"] = (
+                waterlist["user_data"][user_s]["active_day"]
+                * waterlist["debt_transfer"]
+            )
+        if (
+            waterlist["user_data"][user_s]["max_debt_value"]
+            < waterlist["user_data"][user_s]["debt"] + debt_num
+        ):
             raise CannotDebtError
         waterlist["user_data"][user_s]["debt"] += debt_num
-
 
     def is_at(self, msg_chain: list[Comp.BaseMessageComponent], bot_id: int) -> bool:
         for msg in msg_chain:
@@ -222,7 +232,7 @@ class MyPlugin(Star):
             user["today_water"] = 0
             user["today_hp"] = 0
             user["buff"] = [0, 0]
-            user['count'] = 1
+            user["count"] = 1
             user["today_real_hp"] = 0
         return waterlist
 
@@ -230,7 +240,7 @@ class MyPlugin(Star):
         if (
             waterlist["date_mon"] != time.localtime(time.time()).tm_mon
             or waterlist["date_day"] != time.localtime(time.time()).tm_mday
-        ):
+        ) and time.localtime(time.time()).tm_hour >= UPDATE_HOUR:
             try:
                 import random
 
@@ -243,7 +253,9 @@ class MyPlugin(Star):
                 ) = self.get_m_kill(waterlist)
                 waterlist["date_mon"] = time.localtime(time.time()).tm_mon
                 waterlist["date_day"] = time.localtime(time.time()).tm_mday
-                logger.debug(f"更新日期为{waterlist['date_mon']}.{waterlist['date_day']}")
+                logger.debug(
+                    f"更新日期为{waterlist['date_mon']}.{waterlist['date_day']}"
+                )
                 waterlist["water_boss"]["now_hp"] = (
                     waterlist["water_boss"]["today_hp"]
                     + waterlist["water_boss"]["hp_add_of_yesterday"]
@@ -328,7 +340,6 @@ class MyPlugin(Star):
 
         """打水功能"""
         async with self._water_lock:
-            
             message_str = event.message_str.strip()
 
             event.get_sender_name()
@@ -343,7 +354,10 @@ class MyPlugin(Star):
 
             waterlist["message_session"] = event.unified_msg_origin
 
-            if waterlist["user_data"][user_s]["last_active"] != date.today().isoformat():
+            if (
+                waterlist["user_data"][user_s]["last_active"]
+                != date.today().isoformat()
+            ):
                 waterlist["user_data"][user_s]["active_day"] += 1
                 waterlist["user_data"][user_s]["last_active"] = date.today().isoformat()
             # 修正条件判断
@@ -378,21 +392,21 @@ class MyPlugin(Star):
                 if waterlist["water_boss"]["now_hp"] > 0:
                     if (
                         user_s in waterlist["user_data"]
-                        and waterlist['user_data'][user_s]['count'] == 0
+                        and waterlist["user_data"][user_s]["count"] == 0
                     ):
                         yield event.plain_result("你今天已经打过水水了，不要再打了喵！")
                         return
-                    kill_hp = math.ceil(random.randint(1,100) ** (1/2))
+                    kill_hp = math.ceil(random.randint(1, 100) ** (1 / 2))
                     kill_more = (
                         round(
-                            math.ceil(random.randint(1331,1000000) ** (1/3))/10 +
-                            + max(self.get_favorite(sender_id, waterlist) / 100 , 0),
+                            math.ceil(random.randint(1331, 1000000) ** (1 / 3)) / 10
+                            + +max(self.get_favorite(sender_id, waterlist) / 100, 0),
                             1,
                         )
                         if random.randint(0, 99)
                         else 1
                     )
-                    waterlist['user_data'][user_s]['count'] -= 1
+                    waterlist["user_data"][user_s]["count"] -= 1
 
                     buff = self.get_buff(sender_id, waterlist)
                     if buff:
@@ -406,31 +420,37 @@ class MyPlugin(Star):
                         elif level == 3:
                             kill_more += 2.4
 
-                    if waterlist["date_mon"] == 6 and waterlist["date_day"] == 30 and user_s == "3224095013":
-                        kill_hp = 10
-                        kill_more = 30
-
                     fin_kill_hp = round(kill_hp * kill_more, 1)
 
-                    waterlist["user_data"][user_s]["total_hp"] += round(fin_kill_hp / 10, 1)
+                    waterlist["user_data"][user_s]["total_hp"] += round(
+                        fin_kill_hp / 10, 1
+                    )
                     waterlist["user_data"][user_s]["today_real_hp"] += fin_kill_hp
 
                     if kill_hp * kill_more > waterlist["water_boss"]["now_hp"]:
                         add_out_str = f"\n(伤害溢出，原始伤害{fin_kill_hp})"
-                        fin_kill_hp = waterlist["water_boss"]["now_hp"]
                     else:
                         add_out_str = ""
                     waterlist["water_boss"]["now_hp"] = round(
                         waterlist["water_boss"]["now_hp"] - fin_kill_hp, 1
                     )
-                    if waterlist["water_boss"]["now_hp"] == 0 and waterlist["water_boss"]["now_hp"]<=0:
-                        waterlist["water_boss"]["hp_add_of_yesterday"] = 10
-                    add_str = "" if kill_more == 1 else "（暴击）"
-                    add_str_after = (
-                        ""
-                        if waterlist["water_boss"]["now_hp"] != 0
-                        else "(今天的水水被打死了！)"
+
+                    waterlist["water_boss"]["now_hp"] = max(
+                        0, waterlist["water_boss"]["now_hp"]
                     )
+
+                    if waterlist["water_boss"]["now_hp"] == 0:
+                        if waterlist["water_boss"]["hp_add_of_yesterday"] < 0:
+                            die_hour = time.localtime(time.time()).tm_hour
+                            if die_hour < 10:
+                                waterlist["water_boss"]["hp_add_of_yesterday"] = 40
+                            elif die_hour < 16:
+                                waterlist["water_boss"]["hp_add_of_yesterday"] = 30
+                            elif die_hour < 22:
+                                waterlist["water_boss"]["hp_add_of yesterday"] = 20
+                            else:
+                                waterlist["water_boss"]["hp_add_of_yesterday"] = 10
+                    add_str = "" if kill_more == 1 else "（暴击）"
 
                     waterlist["user_data"][user_s]["today_hp"] += fin_kill_hp
 
@@ -439,7 +459,7 @@ class MyPlugin(Star):
                     chain = [
                         Comp.At(qq=event.get_sender_id()),
                         Comp.Plain(
-                            f"\u200b\n 打水水成功，你今天给水水造成的伤害值是{fin_kill_hp}{add_str}（{waterlist['water_boss']['now_hp']}/{waterlist['water_boss']['today_hp']}）。{add_str_after}{add_out_str}"
+                            f"\u200b\n 打水水成功，你今天给水水造成的伤害值是{fin_kill_hp}{add_str}（{waterlist['water_boss']['now_hp']}/{waterlist['water_boss']['today_hp']}）。{add_out_str}"
                         ),
                     ]
                     yield event.chain_result(chain)
@@ -454,12 +474,12 @@ class MyPlugin(Star):
                     yield event.plain_result(
                         f"你现在的灌水可用值：{user_info['total_hp']}（输入“灌水 具体数值”以增加水水血量，打水伤害与灌水可用值换算比为10:1）"
                     )
-                elif (not self.is_float(message_str[2:])) or round(
-                    float(message_str[2:]), 1
-                ) <= 0 or not message_str.startswith("灌水"):
-                    yield event.plain_result(
-                        "参数错误！（请输入正浮点数）"
-                    )
+                elif (
+                    (not self.is_float(message_str[2:]))
+                    or round(float(message_str[2:]), 1) <= 0
+                    or not message_str.startswith("灌水")
+                ):
+                    yield event.plain_result("参数错误！（请输入正浮点数）")
                 else:
                     add_hp = round(float(message_str[2:]), 1)
                     if user_info["total_hp"] < add_hp or (
@@ -506,8 +526,12 @@ class MyPlugin(Star):
                                 "data/plugins/astrbot_plugin_test/images/low-favorite.jpg"
                             )
                         )
-                    elif -200 <= waterlist["user_data"][user_s]["favorite"] <= 0:
-                        chain.append(Comp.Plain("\n快点跪下道歉啊，杂鱼。再不老实点，本小姐可就要认真嘲笑你了哦？呵呵……真可怜，连被骂都要本小姐亲自动手，你这辈子是不是注定只能当别人的笑料啊？"))
+                    elif waterlist["user_data"][user_s]["favorite"] <= 0:
+                        chain.append(
+                            Comp.Plain(
+                                "\n快点跪下道歉啊，杂鱼。再不老实点，本小姐可就要认真嘲笑你了哦？呵呵……真可怜，连被骂都要本小姐亲自动手，你这辈子是不是注定只能当别人的笑料啊？"
+                            )
+                        )
                         chain.append(
                             Comp.Image.fromFileSystem(
                                 "data/plugins/astrbot_plugin_test/images/low-low-favorite.jpg"
@@ -519,16 +543,6 @@ class MyPlugin(Star):
                                 "data/plugins/astrbot_plugin_test/images/high-favorite.jpg"
                             )
                         )
-                    elif waterlist["user_data"][user_s]["favorite"] < -200:
-                        chain = [
-                            Comp.At(qq=sender_id),
-                            Comp.Plain(
-                                f"诶……你的好感度是{waterlist['user_data'][user_s]['favorite']}喵？不会是水水吃水煮黑背鲈吃中毒看错了吧……"
-                            ),
-                            Comp.Image.fromFileSystem(
-                                "data/plugins/astrbot_plugin_test/images/low-low-low-favorite.jpg"
-                            ),
-                        ]
                     yield event.chain_result(chain)
                     return
                 chain = [
@@ -569,20 +583,24 @@ class MyPlugin(Star):
                 logger.debug(f"确认用户{sender_id}今日无buff，正在获取buff")
                 currency = waterlist["user_data"][user_s]["currency"]
                 buff = self.random_buff(currency, waterlist)
-                if waterlist["date_mon"] == 7 and waterlist["date_day"] == 30 and user_s == "3224095013":
-                    buff = (3,3)
+                if (
+                    waterlist["date_mon"] == 7
+                    and waterlist["date_day"] == 30
+                    and user_s == "3224095013"
+                ):
+                    buff = (3, 3)
                 waterlist["user_data"][user_s]["buff"] = buff
                 obc, level = buff
-                waterlist["user_data"][user_s]["currency"] -= waterlist["buff_text_list"][
-                    obc
-                ]["count"][level]
+                waterlist["user_data"][user_s]["currency"] -= waterlist[
+                    "buff_text_list"
+                ][obc]["count"][level]
                 chain = [
                     Comp.At(qq=sender_id),
                     Comp.Plain(self.generate_buff_description(buff, waterlist)),
                 ]
                 yield event.chain_result(chain)
                 if obc == 3:
-                    waterlist['user_data'][user_s]['count'] += level
+                    waterlist["user_data"][user_s]["count"] += level
                 #'''
             elif message_str == "水表":
                 TMPL = """
@@ -608,7 +626,7 @@ class MyPlugin(Star):
                     "buff（获取今日buff，可以带来打水水或者好感增加的收益，部分buff需要货币购买）\n",
                     "水表（你现在看的就是~）\n",
                     "买水水（将好感度转换为货币）\n",
-                    "？？（猜猜看是什么？）"
+                    "？？（猜猜看是什么？）",
                 ]
                 img = await self.html_render(
                     TMPL, {"items": func_text}
@@ -629,22 +647,29 @@ class MyPlugin(Star):
                     or not self.is_int(message_str[4:])
                     or int(message_str[4:]) < 0
                 ):
-                    rep_str = "参数错误！（买水水需要增加空格，请确认输入的数值是正整数）"
+                    rep_str = (
+                        "参数错误！（买水水需要增加空格，请确认输入的数值是正整数）"
+                    )
                     yield event.plain_result(rep_str)
                     return
                 get_currency = int(message_str[4:])
                 if waterlist["user_data"][user_s]["favorite"] - get_currency < 0:
                     try:
                         if waterlist["user_data"][user_s]["favorite"] >= 0:
-                            self.debt_currency(waterlist, user_s, get_currency - waterlist["user_data"][user_s]["favorite"])
+                            self.debt_currency(
+                                waterlist,
+                                user_s,
+                                get_currency
+                                - waterlist["user_data"][user_s]["favorite"],
+                            )
                             waterlist["user_data"][user_s]["favorite"] = 0
                             waterlist["user_data"][user_s]["currency"] += get_currency
                         else:
                             self.debt_currency(waterlist, user_s, get_currency)
                             waterlist["user_data"][user_s]["currency"] += get_currency
-                        rep_str = f"贷款成功，你目前的好感度为{waterlist["user_data"][user_s]["favorite"]}，目前货币数量为{waterlist["user_data"][user_s]["currency"]}"
+                        rep_str = f"贷款成功，你目前的好感度为{waterlist['user_data'][user_s]['favorite']}，目前货币数量为{waterlist['user_data'][user_s]['currency']}"
                     except CannotDebtError:
-                        rep_str = f"你不能兑换这么多货币，你目前的好感度为{waterlist["user_data"][user_s]["favorite"]}，可贷款上限为{waterlist["user_data"][user_s]["max_debt_value"]}，目前贷款数量为{waterlist["user_data"][user_s]["debt"]}"
+                        rep_str = f"你不能兑换这么多货币，你目前的好感度为{waterlist['user_data'][user_s]['favorite']}，可贷款上限为{waterlist['user_data'][user_s]['max_debt_value']}，目前贷款数量为{waterlist['user_data'][user_s]['debt']}"
                     yield event.plain_result(rep_str)
                     self.write_water(waterlist)
                     return
